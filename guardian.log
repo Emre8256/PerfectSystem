@@ -1,0 +1,316 @@
+2025-12-11 02:37:51,794 - INFO - Guardian tarama yaptý. users tablosunda 43 kayýt var.
+2025-12-11 02:37:56,796 - INFO - Guardian tarama yaptý. users tablosunda 48 kayýt var.
+2025-12-11 02:38:01,799 - INFO - Guardian tarama yaptý. users tablosunda 53 kayýt var.
+2025-12-11 02:38:06,801 - INFO - Guardian tarama yaptý. users tablosunda 58 kayýt var.
+2025-12-11 02:38:11,804 - INFO - Guardian tarama yaptý. users tablosunda 63 kayýt var.
+2025-12-11 02:38:16,807 - INFO - Guardian tarama yaptý. users tablosunda 68 kayýt var.
+2025-12-11 02:38:21,810 - INFO - Guardian tarama yaptý. users tablosunda 73 kayýt var.
+2025-12-11 02:38:26,812 - INFO - Guardian tarama yaptý. users tablosunda 78 kayýt var.
+2025-12-11 02:38:31,814 - INFO - Guardian tarama yaptý. users tablosunda 83 kayýt var.
+2025-12-11 02:38:36,817 - INFO - Guardian tarama yaptý. users tablosunda 88 kayýt var.
+2025-12-11 02:38:41,820 - INFO - Guardian tarama yaptý. users tablosunda 93 kayýt var.
+2025-12-11 02:38:46,822 - INFO - Guardian tarama yaptý. users tablosunda 98 kayýt var.
+2025-12-11 02:38:51,824 - INFO - Guardian tarama yaptý. users tablosunda 103 kayýt var.
+2025-12-11 02:38:56,827 - INFO - Guardian tarama yaptý. users tablosunda 108 kayýt var.
+2025-12-11 02:39:01,829 - INFO - Guardian tarama yaptý. users tablosunda 113 kayýt var.
+2025-12-11 02:39:06,832 - INFO - Guardian tarama yaptý. users tablosunda 118 kayýt var.
+2025-12-11 02:39:11,834 - INFO - Guardian tarama yaptý. users tablosunda 123 kayýt var.
+2025-12-11 02:39:16,837 - INFO - Guardian tarama yaptý. users tablosunda 128 kayýt var.
+2025-12-11 02:39:21,839 - INFO - Guardian tarama yaptý. users tablosunda 133 kayýt var.
+2025-12-11 02:39:26,841 - INFO - Guardian tarama yaptý. users tablosunda 138 kayýt var.
+2025-12-11 02:39:31,844 - INFO - Guardian tarama yaptý. users tablosunda 143 kayýt var.
+2025-12-11 02:39:36,846 - INFO - Guardian tarama yaptý. users tablosunda 147 kayýt var.
+2025-12-11 15:47:21,904 - WARNING - ID=2, name=Ab karantinaya alýndý. Sebepler: Ýsim 3 karakterden kýsa; Þifre en az 8 karakter olmalý; Comment alaný boþ
+2025-12-11 15:47:21,910 - WARNING - ID=3, name=OR '1'='1" karantinaya alýndý. Sebepler: Þifre en az 8 karakter olmalý; XSS patterni içeriyor (<script> etiketi)
+2025-12-11 15:47:21,910 - INFO - Guardian tarama yaptý. Toplam 232 kayýt incelendi, 2 kayýt karantinaya alýndý.
+2025-12-11 15:47:26,915 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:47:31,917 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:47:36,920 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:47:41,922 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:47:46,925 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:47:51,927 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:47:56,930 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:01,932 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:06,935 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:11,939 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:16,941 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:21,944 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:26,948 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:31,950 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:36,953 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:41,955 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:46,957 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:51,960 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:48:56,962 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:01,964 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:06,967 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:11,969 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:16,971 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:21,974 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:26,976 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:31,978 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:36,980 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:41,982 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:46,984 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:51,821 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:49:56,823 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:01,824 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:06,827 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:11,829 - INFO - Guardian tarama yaptý. Toplam 230 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:16,833 - INFO - Guardian tarama yaptý. Toplam 231 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:21,837 - INFO - Guardian tarama yaptý. Toplam 236 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:26,841 - INFO - Guardian tarama yaptý. Toplam 241 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:31,844 - INFO - Guardian tarama yaptý. Toplam 245 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:36,848 - INFO - Guardian tarama yaptý. Toplam 250 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:41,853 - INFO - Guardian tarama yaptý. Toplam 255 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:46,857 - INFO - Guardian tarama yaptý. Toplam 260 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:50:51,860 - INFO - Guardian tarama yaptý. Toplam 265 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:57:42,367 - ERROR - Query error: database is locked
+2025-12-11 15:57:52,925 - ERROR - Query error: database is locked
+2025-12-11 15:58:03,375 - ERROR - Query error: database is locked
+2025-12-11 15:58:13,846 - ERROR - Query error: database is locked
+2025-12-11 15:58:24,353 - WARNING - ID=276, name=xss_test karantinaya alýndý. Sebepler: Þifre en az 8 karakter olmalý; XSS patterni içeriyor (<script> etiketi)
+2025-12-11 15:58:24,358 - WARNING - ID=277, name=Ab karantinaya alýndý. Sebepler: Ýsim 3 karakterden kýsa; Comment alaný boþ
+2025-12-11 15:58:24,359 - INFO - Guardian tarama yaptý. Toplam 271 kayýt incelendi, 2 kayýt karantinaya alýndý.
+2025-12-11 15:58:29,363 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:58:34,367 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:58:39,370 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:58:44,372 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:58:49,900 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:58:54,902 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:58:59,905 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:04,908 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:09,910 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:14,913 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:19,915 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:24,919 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:29,922 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:34,924 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:39,927 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:44,929 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:49,931 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:54,934 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 15:59:59,937 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:04,940 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:09,944 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:14,947 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:19,980 - WARNING - ID=278, name=Ab karantinaya alýndý. Sebepler: Ýsim 3 karakterden kýsa; Þifre en az 8 karakter olmalý; Comment alaný boþ
+2025-12-11 16:00:19,981 - INFO - Guardian tarama yaptý. Toplam 270 kayýt incelendi, 1 kayýt karantinaya alýndý.
+2025-12-11 16:00:24,984 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:29,987 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:34,991 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:39,994 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:44,997 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:49,999 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:00:55,003 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:00,006 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:05,009 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:10,012 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:15,015 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:20,018 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:25,021 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:30,024 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:35,028 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:40,062 - WARNING - ID=279, name=mer karantinaya alýndý. Sebepler: Þifre en az 8 karakter olmalý; Comment alaný boþ
+2025-12-11 16:01:40,063 - INFO - Guardian tarama yaptý. Toplam 270 kayýt incelendi, 1 kayýt karantinaya alýndý.
+2025-12-11 16:01:45,073 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:50,075 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:01:55,078 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:00,080 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:05,084 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:10,086 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:15,088 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:20,091 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:25,094 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:30,097 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:35,100 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:40,102 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:45,105 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:50,108 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:02:55,110 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:00,113 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:05,115 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:10,117 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:15,119 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:20,122 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:25,125 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:30,127 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:35,129 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:40,131 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:45,134 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:50,136 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:03:55,139 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:04:00,142 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:04:05,145 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:04:10,148 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:04:15,152 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:04:20,154 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 16:04:25,157 - INFO - Guardian tarama yaptý. Toplam 269 kayýt incelendi, 0 kayýt karantinaya alýndý.
+2025-12-11 18:37:43,157 - WARNING - ID=2, uye_no=UYE60893 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda SQL injection patterni tespit edildi
+2025-12-11 18:37:43,162 - WARNING - ID=4, uye_no=UYE14896 karantinaya alýndý. Sebepler: Soyad alanýnda XSS tespit edildi
+2025-12-11 18:37:43,166 - WARNING - ID=12, uye_no=UYE37443 karantinaya alýndý. Sebepler: Soyad 2 karakterden kýsa
+2025-12-11 18:37:43,170 - WARNING - ID=18, uye_no=UYE28029 karantinaya alýndý. Sebepler: Soyad rakam içeremez
+2025-12-11 18:37:43,174 - WARNING - ID=21, uye_no=UYE80738 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda XSS tespit edildi
+2025-12-11 18:37:43,177 - WARNING - ID=22, uye_no=UYE42108 karantinaya alýndý. Sebepler: Telefon numarasý uzunluðu geçersiz (10-11 hane olmalý)
+2025-12-11 18:37:43,184 - WARNING - ID=25, uye_no=12 karantinaya alýndý. Sebepler: Üyelik numarasý uzunluðu geçersiz (4-20 karakter olmalý); Üyelik numarasý harf + rakam içermiyor
+2025-12-11 18:37:43,188 - WARNING - ID=29, uye_no=UYE37447 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda XSS tespit edildi
+2025-12-11 18:37:43,188 - INFO - Guardian tarama yaptý. Toplam 34 üye incelendi, 8 üye karantinaya alýndý.
+2025-12-11 18:37:48,192 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:37:53,195 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:37:58,197 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:03,200 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:08,204 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:13,206 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:18,209 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:23,211 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:28,214 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:33,217 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:38,220 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:43,222 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:48,225 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:53,227 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:38:58,230 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:03,233 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:08,235 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:13,238 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:18,240 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:23,243 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:28,246 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:33,249 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:38,252 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:43,255 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:48,258 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:53,261 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:39:58,264 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:03,266 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:08,268 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:13,271 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:18,274 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:23,277 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:28,279 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:33,282 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:38,284 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:43,286 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:48,289 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:53,291 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:40:58,294 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:03,297 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:08,299 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:13,301 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:18,304 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:23,322 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:28,324 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:33,327 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:38,329 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:43,331 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:48,333 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:53,335 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:41:58,336 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:03,339 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:08,341 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:13,342 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:18,344 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:23,347 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:28,349 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:33,351 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:38,353 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:43,356 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:48,359 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:53,362 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:42:58,365 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:03,367 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:08,370 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:13,373 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:18,376 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:23,379 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:28,382 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:33,384 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:38,388 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:43,391 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:48,393 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:53,397 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:43:58,399 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:03,403 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:08,405 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:13,408 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:18,411 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:23,413 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:28,416 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:33,419 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:38,421 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-11 18:44:43,424 - INFO - Guardian tarama yaptý. Toplam 26 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:41:25,449 - WARNING - ID=35, uye_no=UYE97151 karantinaya alýndý. Sebepler: Ad 3 karakterden kýsa
+2025-12-13 19:41:25,459 - WARNING - ID=39, uye_no=UYE73527 karantinaya alýndý. Sebepler: Telefon numarasý uzunluðu geçersiz (10-11 hane olmalý)
+2025-12-13 19:41:25,469 - WARNING - ID=41, uye_no=12 karantinaya alýndý. Sebepler: Üyelik numarasý uzunluðu geçersiz (4-20 karakter olmalý); Üyelik numarasý harf + rakam içermiyor
+2025-12-13 19:41:25,478 - WARNING - ID=42, uye_no=UYE30114 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda SQL injection patterni tespit edildi
+2025-12-13 19:41:25,488 - WARNING - ID=43, uye_no=UYE94875 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda SQL injection patterni tespit edildi
+2025-12-13 19:41:25,497 - WARNING - ID=48, uye_no=UYE51073 karantinaya alýndý. Sebepler: Ad 3 karakterden kýsa; Ad rakam içeremez
+2025-12-13 19:41:25,507 - WARNING - ID=52, uye_no=UYE96901 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda XSS tespit edildi
+2025-12-13 19:41:25,516 - WARNING - ID=53, uye_no=OR '1'='1' karantinaya alýndý. Sebepler: Üyelik numarasý zararlý içerik içeriyor (XSS/SQLi)
+2025-12-13 19:41:25,527 - WARNING - ID=56, uye_no=UYE36100 karantinaya alýndý. Sebepler: Email alanýnda XSS/SQLi tespit edildi
+2025-12-13 19:41:25,537 - WARNING - ID=57, uye_no=UYE41753 karantinaya alýndý. Sebepler: Email formatý geçersiz
+2025-12-13 19:41:25,546 - WARNING - ID=60, uye_no=UYE68537 karantinaya alýndý. Sebepler: Telefon numarasý uzunluðu geçersiz (10-11 hane olmalý)
+2025-12-13 19:41:25,556 - WARNING - ID=64, uye_no=UYE79046 karantinaya alýndý. Sebepler: Email formatý geçersiz
+2025-12-13 19:41:25,566 - WARNING - ID=65, uye_no=UYE72828 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda XSS tespit edildi
+2025-12-13 19:41:25,576 - WARNING - ID=67, uye_no=UYE96912 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda SQL injection patterni tespit edildi
+2025-12-13 19:41:25,587 - WARNING - ID=76, uye_no=UYE13102 karantinaya alýndý. Sebepler: Ad 3 karakterden kýsa; Ad rakam içeremez
+2025-12-13 19:41:25,596 - WARNING - ID=77, uye_no=UYE65552 karantinaya alýndý. Sebepler: Soyad rakam içeremez
+2025-12-13 19:41:25,606 - WARNING - ID=82, uye_no=UYE30369 karantinaya alýndý. Sebepler: Ad 3 karakterden kýsa
+2025-12-13 19:41:25,616 - WARNING - ID=84, uye_no=UYE96184 karantinaya alýndý. Sebepler: Soyad rakam içeremez
+2025-12-13 19:41:25,626 - WARNING - ID=87, uye_no=UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU karantinaya alýndý. Sebepler: Üyelik numarasý uzunluðu geçersiz (4-20 karakter olmalý); Üyelik numarasý harf + rakam içermiyor
+2025-12-13 19:41:25,635 - WARNING - ID=90, uye_no=UYE99008 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda SQL injection patterni tespit edildi
+2025-12-13 19:41:25,645 - WARNING - ID=97, uye_no=UYE89973 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda SQL injection patterni tespit edildi
+2025-12-13 19:41:25,655 - WARNING - ID=99, uye_no=UYE76855 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda SQL injection patterni tespit edildi
+2025-12-13 19:41:25,666 - WARNING - ID=104, uye_no=UYE44233 karantinaya alýndý. Sebepler: Adres/Açýklama alanýnda SQL injection patterni tespit edildi
+2025-12-13 19:41:25,677 - WARNING - ID=109, uye_no=UYE01244 karantinaya alýndý. Sebepler: Soyad rakam içeremez
+2025-12-13 19:41:25,677 - INFO - Guardian tarama yaptý. Toplam 106 üye incelendi, 24 üye karantinaya alýndý.
+2025-12-13 19:41:30,681 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:41:35,682 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:41:40,686 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:41:45,688 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:41:50,690 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:41:55,693 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:42:00,695 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:42:05,696 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:42:10,699 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-13 19:42:15,701 - INFO - Guardian tarama yaptý. Toplam 82 üye incelendi, 0 üye karantinaya alýndý.
+2025-12-24 00:23:14,753 - INFO - Guardian baÅŸlatÄ±ldÄ±. Tarama aralÄ±ÄŸÄ±: 5s, DB timeout: 10s
+2025-12-24 00:23:14,790 - WARNING - ID=115, uye_no=UYE97610 karantinaya alÄ±ndÄ±. Sebepler: Soyad 2 karakterden kÄ±sa
+2025-12-24 00:23:14,794 - WARNING - ID=116, uye_no=UYE82840 karantinaya alÄ±ndÄ±. Sebepler: Telefon numarasÄ± uzunluÄŸu geÃ§ersiz (10-11 hane olmalÄ±)
+2025-12-24 00:23:14,798 - WARNING - ID=117, uye_no=UYE04446 karantinaya alÄ±ndÄ±. Sebepler: Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi
+2025-12-24 00:23:14,805 - WARNING - ID=120, uye_no=OR '1'='1' karantinaya alÄ±ndÄ±. Sebepler: Ãœyelik numarasÄ± zararlÄ± iÃ§erik iÃ§eriyor (XSS/SQLi); Email alanÄ±nda XSS/SQLi tespit edildi; Telefon numarasÄ± uzunluÄŸu geÃ§ersiz (10-11 hane olmalÄ±); Telefon numarasÄ± rakamlardan oluÅŸmalÄ±; Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi
+2025-12-24 00:23:14,814 - WARNING - ID=123, uye_no=UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU karantinaya alÄ±ndÄ±. Sebepler: Ãœyelik numarasÄ± uzunluÄŸu geÃ§ersiz (4-20 karakter olmalÄ±); Ãœyelik numarasÄ± harf + rakam iÃ§ermiyor
+2025-12-24 00:23:14,818 - WARNING - ID=126, uye_no=UYE<script> karantinaya alÄ±ndÄ±. Sebepler: Ãœyelik numarasÄ± harf + rakam iÃ§ermiyor; Ãœyelik numarasÄ± zararlÄ± iÃ§erik iÃ§eriyor (XSS/SQLi); Ad alanÄ±nda XSS tespit edildi; Email alanÄ±nda XSS/SQLi tespit edildi; Telefon numarasÄ± uzunluÄŸu geÃ§ersiz (10-11 hane olmalÄ±); Telefon numarasÄ± rakamlardan oluÅŸmalÄ±; Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi; Adres/AÃ§Ä±klama alanÄ±nda SQL injection patterni tespit edildi
+2025-12-24 00:23:14,822 - WARNING - ID=128, uye_no=UYE15671 karantinaya alÄ±ndÄ±. Sebepler: Soyad 2 karakterden kÄ±sa
+2025-12-24 00:23:14,827 - WARNING - ID=129, uye_no=<script> karantinaya alÄ±ndÄ±. Sebepler: Ãœyelik numarasÄ± harf + rakam iÃ§ermiyor; Ãœyelik numarasÄ± zararlÄ± iÃ§erik iÃ§eriyor (XSS/SQLi)
+2025-12-24 00:23:14,832 - WARNING - ID=130, uye_no=UYE70359 karantinaya alÄ±ndÄ±. Sebepler: Soyad 2 karakterden kÄ±sa
+2025-12-24 00:23:14,833 - INFO - Guardian tarama tamamlandÄ±. Toplam: 98 Ã¼ye, Karantina: 9, Hata: 0, SÃ¼re: 0.08s
+2025-12-24 00:23:19,847 - INFO - Guardian tarama tamamlandÄ±. Toplam: 89 Ã¼ye, Karantina: 0, Hata: 0, SÃ¼re: 0.00s
+2025-12-24 00:23:24,856 - INFO - Guardian tarama tamamlandÄ±. Toplam: 89 Ã¼ye, Karantina: 0, Hata: 0, SÃ¼re: 0.01s
+2025-12-24 00:23:29,862 - INFO - Guardian tarama tamamlandÄ±. Toplam: 89 Ã¼ye, Karantina: 0, Hata: 0, SÃ¼re: 0.00s
+2025-12-24 00:23:34,866 - INFO - Guardian tarama tamamlandÄ±. Toplam: 89 Ã¼ye, Karantina: 0, Hata: 0, SÃ¼re: 0.00s
+2025-12-24 00:23:39,885 - WARNING - ID=132, uye_no=UYE36132 karantinaya alÄ±ndÄ±. Sebepler: Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi
+2025-12-24 00:23:39,890 - WARNING - ID=133, uye_no=UYE05780 karantinaya alÄ±ndÄ±. Sebepler: Email alanÄ±nda XSS/SQLi tespit edildi
+2025-12-24 00:23:39,890 - INFO - Guardian tarama tamamlandÄ±. Toplam: 92 Ã¼ye, Karantina: 2, Hata: 0, SÃ¼re: 0.02s
+2025-12-24 00:23:44,922 - WARNING - ID=134, uye_no=UYE48469 karantinaya alÄ±ndÄ±. Sebepler: Ad 3 karakterden kÄ±sa; Ad rakam iÃ§eremez
+2025-12-24 00:23:44,922 - INFO - Guardian tarama tamamlandÄ±. Toplam: 92 Ã¼ye, Karantina: 1, Hata: 0, SÃ¼re: 0.02s
+2025-12-24 00:23:49,945 - WARNING - ID=136, uye_no=OR '1'='1' karantinaya alÄ±ndÄ±. Sebepler: Ãœyelik numarasÄ± zararlÄ± iÃ§erik iÃ§eriyor (XSS/SQLi); Email alanÄ±nda XSS/SQLi tespit edildi; Telefon numarasÄ± uzunluÄŸu geÃ§ersiz (10-11 hane olmalÄ±); Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi; Adres/AÃ§Ä±klama alanÄ±nda SQL injection patterni tespit edildi
+2025-12-24 00:23:49,949 - WARNING - ID=138, uye_no=UYE73616 karantinaya alÄ±ndÄ±. Sebepler: Email formatÄ± geÃ§ersiz
+2025-12-24 00:23:49,949 - INFO - Guardian tarama tamamlandÄ±. Toplam: 94 Ã¼ye, Karantina: 2, Hata: 0, SÃ¼re: 0.02s
+2025-12-24 00:23:54,961 - INFO - Guardian tarama tamamlandÄ±. Toplam: 94 Ã¼ye, Karantina: 0, Hata: 0, SÃ¼re: 0.00s
+2025-12-24 00:23:59,976 - WARNING - ID=141, uye_no=UYE<script> karantinaya alÄ±ndÄ±. Sebepler: Ãœyelik numarasÄ± harf + rakam iÃ§ermiyor; Ãœyelik numarasÄ± zararlÄ± iÃ§erik iÃ§eriyor (XSS/SQLi); Ad alanÄ±nda XSS tespit edildi; Soyad alanÄ±nda XSS tespit edildi; Telefon numarasÄ± uzunluÄŸu geÃ§ersiz (10-11 hane olmalÄ±); Telefon numarasÄ± rakamlardan oluÅŸmalÄ±; Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi
+2025-12-24 00:23:59,980 - WARNING - ID=142, uye_no=UYE73366 karantinaya alÄ±ndÄ±. Sebepler: Adres/AÃ§Ä±klama alanÄ±nda SQL injection patterni tespit edildi
+2025-12-24 00:23:59,985 - WARNING - ID=143, uye_no=UYE88533 karantinaya alÄ±ndÄ±. Sebepler: Soyad alanÄ±nda XSS tespit edildi
+2025-12-24 00:23:59,985 - INFO - Guardian tarama tamamlandÄ±. Toplam: 97 Ã¼ye, Karantina: 3, Hata: 0, SÃ¼re: 0.02s
+2025-12-24 00:24:05,006 - WARNING - ID=144, uye_no=UYE<script> karantinaya alÄ±ndÄ±. Sebepler: Ãœyelik numarasÄ± harf + rakam iÃ§ermiyor; Ãœyelik numarasÄ± zararlÄ± iÃ§erik iÃ§eriyor (XSS/SQLi); Ad rakam iÃ§eremez; Telefon numarasÄ± uzunluÄŸu geÃ§ersiz (10-11 hane olmalÄ±); Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi
+2025-12-24 00:24:05,007 - INFO - Guardian tarama tamamlandÄ±. Toplam: 96 Ã¼ye, Karantina: 1, Hata: 0, SÃ¼re: 0.02s
+2025-12-24 00:24:10,027 - WARNING - ID=146, uye_no=UYE22071 karantinaya alÄ±ndÄ±. Sebepler: Ad 3 karakterden kÄ±sa; Ad rakam iÃ§eremez
+2025-12-24 00:24:10,031 - WARNING - ID=148, uye_no=UYE36691 karantinaya alÄ±ndÄ±. Sebepler: Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi
+2025-12-24 00:24:10,032 - INFO - Guardian tarama tamamlandÄ±. Toplam: 98 Ã¼ye, Karantina: 2, Hata: 0, SÃ¼re: 0.02s
+2025-12-24 00:24:15,056 - WARNING - ID=149, uye_no=OR '1'='1' karantinaya alÄ±ndÄ±. Sebepler: Ãœyelik numarasÄ± zararlÄ± iÃ§erik iÃ§eriyor (XSS/SQLi); Telefon numarasÄ± uzunluÄŸu geÃ§ersiz (10-11 hane olmalÄ±); Adres/AÃ§Ä±klama alanÄ±nda XSS tespit edildi; Adres/AÃ§Ä±klama alanÄ±nda SQL injection patterni tespit edildi
+2025-12-24 00:24:15,056 - INFO - Guardian tarama tamamlandÄ±. Toplam: 97 Ã¼ye, Karantina: 1, Hata: 0, SÃ¼re: 0.02s
+2025-12-24 00:24:20,068 - INFO - Guardian tarama tamamlandÄ±. Toplam: 96 Ã¼ye, Karantina: 0, Hata: 0, SÃ¼re: 0.00s
+2025-12-24 00:24:25,071 - INFO - Guardian tarama tamamlandÄ±. Toplam: 96 Ã¼ye, Karantina: 0, Hata: 0, SÃ¼re: 0.00s
+2025-12-24 00:24:26,746 - INFO - Guardian kullanÄ±cÄ± tarafÄ±ndan durduruldu (Ctrl+C).
+2025-12-24 02:53:59,849 - INFO - Guardian baÅŸlatÄ±ldÄ±. Tarama aralÄ±ÄŸÄ±: 5s, DB timeout: 10s
+2025-12-24 02:53:59,857 - INFO - Guardian tarama tamamlandÄ±. Toplam: 96 Ã¼ye, Karantina: 0, Hata: 0, SÃ¼re: 0.01s
